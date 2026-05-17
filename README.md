@@ -4,24 +4,15 @@ Please see the corresponding sections below for details.
 
 Dependencies
 ============
-
-  URI: <first dependency>
-  branch: <branch name>
-
-  URI: <second dependency>
-  branch: <branch name>
-
-  .
-  .
-  .
-
+No dependencies
+  
 Patches
 =======
 
-Please submit any patches against the meta-led layer to the xxxx mailing list (xxxx@zzzz.org)
+Please submit any patches against the meta-led layer to mohamed.lamine.kartobi@gmail.com
 and cc: the maintainer:
 
-Maintainer: XXX YYYYYY <xxx.yyyyyy@zzzzz.com>
+Maintainer: Mohamed Lamine KARTOBI mohamed.lamine.kartobi@gmail.com
 
 Table of Contents
 =================
@@ -38,4 +29,9 @@ Run 'bitbake-layers add-layer meta-led'
 II. Misc
 ========
 
---- replace with specific information about the meta-led layer ---
+Build LED API (HAL Led), test integration app, and features test app
+```bash
+bitbake hal-led
+bitbake led-test
+bitbake led-app
+```
