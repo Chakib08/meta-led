@@ -1,1 +1,1 @@
-IMAGE_INSTALL:append = " ccsp-testcomponent"
+IMAGE_INSTALL:append = " ccsp-testcomponent hal-led led-test led-app"
