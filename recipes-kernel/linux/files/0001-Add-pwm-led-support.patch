@@ -1,0 +1,58 @@
+--- a/arch/arm/boot/dts/bcm2711-rpi-4-b.dts	2026-05-02 17:28:13.617089570 +0200
++++ b/arch/arm/boot/dts/bcm2711-rpi-4-b.dts	2026-05-02 18:24:22.790352399 +0200
+@@ -12,6 +12,25 @@
+ 		/* 8250 auxiliary UART instead of pl011 */
+ 		stdout-path = "serial1:115200n8";
+ 	};
++ 
++	pwm_leds: pwm-leds {
++        compatible = "pwm-leds";
++        status = "okay";
++
++        led_gpio12: led-gpio12 {
++            label = "led-gpio12";
++            pwms = <&pwm 0 10000000 0>; /* ch0 = GPIO12 = PWM0 */
++            max-brightness = <255>;
++            linux,default-trigger = "none";
++        };
++
++        led_gpio13: led-gpio13 {
++            label = "led-gpio13";
++            pwms = <&pwm 1 10000000 0>; /* ch1 = GPIO13 = PWM1 */
++            max-brightness = <255>;
++            linux,default-trigger = "none";
++        };
++    };
+ 
+ 	leds {
+ 		led-act {
+@@ -534,10 +553,29 @@
+ 	};
+ };
+ 
++&pwm {
++    pinctrl-names = "default";
++    pinctrl-0 = <&pwm0_0_gpio12 &pwm0_1_gpio13>;
++    assigned-clock-rates = <100000000>;
++    status = "okay";
++};
++
+ &pwm1 {
+ 	status = "disabled";
+ };
+ 
++&i2c5 {
++    status = "disabled";
++};
++
++&uart5 {
++    status = "disabled";
++};
++
++&spi5 {
++    status = "disabled";
++};
++
+ &audio {
+ 	pinctrl-names = "default";
+ 	pinctrl-0 = <&audio_pins>;
