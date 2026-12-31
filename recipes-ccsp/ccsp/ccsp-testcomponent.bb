@@ -26,6 +26,7 @@ DEPENDS_append = " ${@bb.utils.contains('DISTRO_FEATURES', 'safec', ' safec', " 
 require recipes-ccsp/ccsp/ccsp_common.inc
 SRC_URI = "git://github.com/Chakib08/ccsptestcomponent.git;protocol=https;branch=main"
 SRCREV = "${AUTOREV}"
+PV = "1.0+git${SRCPV}"
 S = "${WORKDIR}/git"
 
 inherit autotools
