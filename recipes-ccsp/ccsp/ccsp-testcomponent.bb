@@ -24,7 +24,7 @@ DEPENDS = "ccsp-common-library dbus openssl hal-cm hal-dhcpv4c hal-ethsw hal-moc
 DEPENDS_append = " ${@bb.utils.contains('DISTRO_FEATURES', 'safec', ' safec', " ", d)}"
 
 require recipes-ccsp/ccsp/ccsp_common.inc
-SRC_URI = "git://gitlab.com/rdkb-dev/rdk/components/custom/ccsptestcomponent.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/Chakib08/ccsptestcomponent.git;protocol=https;branch=main"
 SRCREV = "${AUTOREV}"
 S = "${WORKDIR}/git"
 

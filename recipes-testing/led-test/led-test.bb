@@ -1,10 +1,10 @@
 SUMMARY = "LED HAL Test Application for RDK Broadband"
 DESCRIPTION = "Comprehensive test suite for LED HAL library functionality"
-HOMEPAGE = "https://gitlab.com/rdkb-dev/hal/hal_led"
+HOMEPAGE = "https://github.com/Chakib08/hal_led"
 LICENSE = "CLOSED"
 SECTION = "console"
 
-SRC_URI = "git://gitlab.com/rdkb-dev/hal/hal_led.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/Chakib08/hal_led.git;protocol=https;branch=main"
 SRCREV = "2b8d916ce8294d796b9d6f0b2bb7ab43826065cb"
 PV = "1.0+git${SRCPV}"
 
